@@ -1,0 +1,28 @@
+# Environment files
+.env
+.env.local
+
+# Go
+backend/server
+*.exe
+
+# Node
+node_modules/
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.out
+coverage/
